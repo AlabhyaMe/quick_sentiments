@@ -1,7 +1,7 @@
 [![PyPI Version](https://img.shields.io/pypi/v/quick-sentiments)](https://pypi.org/project/quick-sentiments/)
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/quick-sentiments?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/quick-sentiments)
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-[![Downloads](https://static.pepy.tech/badge/your-package-name/month)](https://pepy.tech/project/your-package-name)
+
 
 #  Quick Sentiments
 
@@ -19,7 +19,11 @@ git clone https://github.com/AlabhyaMe/quick_sentiments.git
 Then run the command in the command prompt or notebook where git is cloned. Make sure you are in the main directory - quick_sentiments
 
 ```
+<<<<<<< HEAD
 pip install .\dist\quick_sentiments-0.7.2-py3-none-any.whl # please note, sometimes I might not have updated the version number to the  latest
+=======
+pip install .\dist\quick_sentiments-0.7.1-py3-none-any.whl # please note, sometimes I might not have updated the version number to the  latest
+>>>>>>> 5590e2cffdc771f5d380e52ae040af1884afa9f4
 ```
 
 This Python package is designed to streamline natural language processing (NLP) for sentiment analysis. It achieves this by combining various vectorization techniques with machine learning models. The package automates the often complex and time-consuming vectorization process, allowing users to skip the manual coding typically required for this step. Additionally, users can easily select their preferred machine learning models to conduct sentiment analysis.
