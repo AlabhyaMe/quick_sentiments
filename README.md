@@ -20,9 +20,8 @@ Then run the command in the command prompt or notebook where git is cloned. Make
 
 ```
 <<<<<<< HEAD
-pip install .\dist\quick_sentiments-0.7.2-py3-none-any.whl # please note, sometimes I might not have updated the version number to the  latest
-=======
-pip install .\dist\quick_sentiments-0.7.1-py3-none-any.whl # please note, sometimes I might not have updated the version number to the  latest
+pip install .\dist\quick_sentiments-0.7.2-py3-none-any.whl # please note, sometimes I might not have updated the version number to the  latest, find the latest version in the Git Badge or pypi
+
 >>>>>>> 5590e2cffdc771f5d380e52ae040af1884afa9f4
 ```
 
