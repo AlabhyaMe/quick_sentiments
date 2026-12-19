@@ -87,8 +87,9 @@ def run_pipeline(
         "term_frequency": "tf",
 
         "glove": "glove_25",
+        "glove25": "glove_25",
         "glove_25": "glove_25",
-        "glove50": "glove_25",
+        "glove50": "glove_50",
         "glove_50": "glove_50",
         "glove100": "glove_100",
         "glove_100": "glove_100",
